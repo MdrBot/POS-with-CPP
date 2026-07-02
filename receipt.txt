@@ -1,0 +1,106 @@
+===== Receipt =====
+Time: Tue Apr 29 20:13:04 2025
+
+Cappuccino x2 - Rs.300.000000
+Cafe Mocha x1 - Rs.160.000000
+Iced Latte x1 - Rs.160.000000
+Cheese Toast x1 - Rs.130.000000
+Cupcake x1 - Rs.60.000000
+Macaron x1 - Rs.70.000000
+Total: Rs.880
+
+===== Receipt =====
+Time: Tue Apr 29 20:22:11 2025
+
+Cappuccino x2 - Rs.300.000000
+Cafe Mocha x2 - Rs.320.000000
+Iced Latte x1 - Rs.160.000000
+Cheese Toast x1 - Rs.130.000000
+Cupcake x1 - Rs.60.000000
+Macaron x1 - Rs.70.000000
+Total: Rs.1040
+
+===== Receipt =====
+Time: Tue Apr 29 20:25:08 2025
+
+Cappuccino x1 - Rs.150.000000
+Cafe Mocha x1 - Rs.160.000000
+Iced Latte x2 - Rs.320.000000
+Cheese Toast x1 - Rs.130.000000
+Total: Rs.760.00
+
+===== Receipt =====
+Time: Tue Apr 29 20:26:29 2025
+
+Cappuccino x1 - Rs.150.000000
+Cafe Mocha x1 - Rs.160.000000
+Iced Latte x2 - Rs.320.000000
+Macaron x1 - Rs.70.000000
+Total: Rs.700.00
+
+===== Receipt =====
+Time: Tue Apr 29 20:31:10 2025
+
+Total: Rs.470.00
+
+===== Receipt =====
+Time: Tue Apr 29 20:33:05 2025
+
+Cappuccino x1 - Rs.150.000000
+Cafe Mocha x1 - Rs.160.000000
+Iced Latte x1 - Rs.160.000000
+Total: Rs.470.00
+
+===== Receipt =====
+Time: Tue Apr 29 20:35:52 2025
+
+Cappuccino x1 - Rs.150
+Cafe Mocha x1 - Rs.160
+Iced Latte x1 - Rs.160
+Cupcake x1 - Rs.60
+Macaron x1 - Rs.70
+Total: Rs.600.00
+
+===== Receipt =====
+Time: Thu Jul 03 19:55:21 2025
+
+Cappuccino x2 - Rs.300
+Cafe Mocha x1 - Rs.160
+Iced Latte x1 - Rs.160
+Macaron x1 - Rs.70
+Total: Rs.690.00
+
+===== Receipt =====
+Time: Tue Jul 15 19:13:31 2025
+
+Cappuccino x1 - Rs.150
+Cafe Mocha x1 - Rs.160
+Iced Latte x1 - Rs.160
+Total: Rs.470.00
+
+===== RECEIPT =====
+Time: Tue Jul 15 19:23:38 2025
+Cafe Mocha x1  Rs.160.00
+Macaron x2  Rs.140.00
+Total: Rs.300.00
+
+===== RECEIPT =====
+Time: Thu Jul 17 21:22:04 2025
+Cappuccino x2  Rs.300.00
+Cupcake x1  Rs.60.00
+Total: Rs.360.00
+
+===== Receipt =====
+Time: Fri Jul 18 21:54:18 2025
+
+Cappuccino x2 - Rs.300
+Iced Latte x2 - Rs.320
+Total: Rs.620.00
+
+===== Receipt =====
+Time: Thu Jul 02 20:41:48 2026
+
+Cappuccino x2 - Rs.300
+Cheese Toast x1 - Rs.130
+Macaron x1 - Rs.70
+Total: Rs.500.00
